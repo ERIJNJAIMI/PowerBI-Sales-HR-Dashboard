@@ -71,7 +71,7 @@ Ce projet m’a permis de combiner **analyse de données, storytelling et concep
 ## 👩‍💻 Auteur
 **Arij NJAIMI**  
 Étudiante en ingénierie des données | Data Analyst & Power BI Enthusiast  
-🔗 [LinkedIn](https://linkedin.com/in/arijnj) | [GitHub](https://github.com/ERIJNJAIMI)
+🔗 [LinkedIn](https://linkedin.com/in/arij-njaimi) | [GitHub](https://github.com/ERIJNJAIMI)
 
 ---
 
@@ -114,5 +114,6 @@ Its goal is to design an **interactive dashboard** that provides insights into:
 ### 👩‍💻 Author
 **Arij NJAIMI**  
 Data Engineering Student | Data Analyst & Power BI Enthusiast  
-🔗 [LinkedIn](https://linkedin.com/in/arijnj) | [GitHub](https://github.com/ERIJNJAIMI)
+🔗 [LinkedIn](https://linkedin.com/in/arij-njaimi) | [GitHub](https://github.com/ERIJNJAIMI)
+
 
