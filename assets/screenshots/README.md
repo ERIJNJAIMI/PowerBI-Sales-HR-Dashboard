@@ -2,11 +2,11 @@
 
 Rapport Power BI en deux pages : analyse des performances commerciales et suivi des indicateurs RH.
 
-![Analyse des ventes](assets/screenshots/01-sales-overview.png)
+![Analyse des ventes](https://raw.githubusercontent.com/ERIJNJAIMI/PowerBI-Sales-HR-Dashboard/main/assets/screenshots/01-sales-overview.png)
 
 *Page ICX Overview — 55,39 M de chiffre d'affaires et 35,59 M de profit sur 15 000 commandes, pour un panier moyen de 3,69 K. Le canal Store concentre à lui seul 57 % des ventes, et la courbe annuelle montre un pic en 2012-2013 suivi d'un repli en 2014.*
 
-![Dashboard RH](assets/screenshots/02-hr.png)
+![Dashboard RH](https://raw.githubusercontent.com/ERIJNJAIMI/PowerBI-Sales-HR-Dashboard/main/assets/screenshots/02-hr.png)
 
 *Page HR Dashboard — 50 employés, 3,05 K de salaire moyen et 12,4 ans d'ancienneté moyenne. La Production est à la fois le premier effectif et la première masse salariale ; les femmes représentent 42 % des effectifs et 41 % des années de service cumulées.*
 
@@ -52,6 +52,7 @@ Modélisation sous Power Query, écriture de mesures DAX, conception d'un rappor
 
 ```
 PowerBI-Sales-HR-Dashboard/
+├─ Sales-HR-Dashboard.pbix
 ├─ SalesData.xlsx
 ├─ README.md
 └─ assets/screenshots/
